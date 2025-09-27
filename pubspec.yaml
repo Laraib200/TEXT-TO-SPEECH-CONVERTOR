@@ -1,0 +1,39 @@
+name: flutter_application_1
+description: A new Flutter project.
+publish_to: 'none' # Agar pub.dev pe publish karna ho to ye line hata dena
+
+version: 1.0.0+1
+
+environment:
+  sdk: ">=3.3.0 <4.0.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  # iOS style icons
+  cupertino_icons: ^1.0.8
+
+  # Networking
+  http: ^1.2.2
+
+  # File storage paths
+  path_provider: ^2.1.4
+
+  # Play audio files
+  audioplayers: ^6.1.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+
+  # Best practices lints
+  flutter_lints: ^5.0.0
+
+flutter:
+  uses-material-design: true
+
+  # Agar custom images/assets use karne ho to uncomment karke apne assets ka path add karo:
+  # assets:
+  #   - assets/images/
+  #   - assets/sounds/
